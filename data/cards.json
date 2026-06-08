@@ -1,0 +1,18 @@
+[
+  {
+    "id": "5263F1DE",
+    "amount": "1200.00",
+    "date": "2026-06-08",
+    "description": "Monthly rent payment",
+    "category": "Housing",
+    "status": "completed"
+  },
+  {
+    "id": "B15A945A",
+    "amount": "49.99",
+    "date": "2026-06-08",
+    "description": "Coffee subscription",
+    "category": "Food",
+    "status": "completed"
+  }
+]
